@@ -1,0 +1,17 @@
+# Move into your project folder
+cd path/to/csr-ai-agent/
+
+# Initialize git locally
+git init
+
+# Add all files
+git add .
+
+# Commit them
+git commit -m "Initial commit - CSR AI Agent project"
+
+# Add remote repo (replace with your actual GitHub repo URL)
+git remote add origin https://github.com/YOUR-USERNAME/csr-ai-agent.git
+
+# Push code
+git push -u origin main
