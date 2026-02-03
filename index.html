@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PerfectKick 100% Prediction Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">PerfectKick</div>
+        <button class="pill">100% Mode Active</button>
+      </nav>
+      <div class="hero-content">
+        <div>
+          <h1>100% Prediction Soccer App</h1>
+          <p class="lead">
+            Predict every match, pick the winner confidently, and track beating chances with daily
+            game intelligence.
+          </p>
+          <div class="hero-actions">
+            <button class="primary">Get Today’s Picks</button>
+            <button class="ghost">View All Fixtures</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Today’s Lock</h3>
+          <p id="today-lock">Loading...</p>
+          <div class="lock-meta">
+            <span id="lock-time"></span>
+            <span class="lock-confidence" id="lock-confidence"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-header">
+          <h2>Daily Predictions</h2>
+          <div class="date-picker">
+            <label for="date-select">Select day</label>
+            <input type="date" id="date-select" />
+          </div>
+        </div>
+        <div id="daily-predictions" class="grid"></div>
+      </section>
+
+      <section class="section light">
+        <div class="section-header">
+          <h2>Week-at-a-Glance Fixtures</h2>
+          <p class="muted">Browse the next 7 days of matches with predicted winners.</p>
+        </div>
+        <div id="weekly-schedule" class="schedule"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Beating Chances</h2>
+          <p class="muted">Confidence levels are calculated per match and updated daily.</p>
+        </div>
+        <div id="beating-chances" class="chances"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>PerfectKick</strong>
+        <p class="muted">
+          Built for matchday insights. Predictions are simulated for demonstration and should not
+          be treated as guaranteed outcomes.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
